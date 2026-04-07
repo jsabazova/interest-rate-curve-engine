@@ -1,4 +1,4 @@
-# Student Notes — Interest Rate Curve Engine
+# Study Notes — Interest Rate Curve Engine
 
 These notes explain what this project does, why it matters, and how to read
 the output — assuming you have a software background but no finance background.
